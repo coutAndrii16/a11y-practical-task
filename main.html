@@ -1,15 +1,20 @@
 <!doctype html>
-<html>
+<html lang="en-GB">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <link rel="stylesheet" href="./assets/fonts/feather/feather.css">
     <link rel="stylesheet" href="./assets/css/theme.css">
     <link rel="stylesheet" href="./assets/css/site.css">
-    <title>Page title</title>
+    <title>ACME Fashion House | Clothing, Shoes and Accessories for Women, Men and Kids</title>
 </head>
 <body>
-<div class="navbar navbar-topbar navbar-expand-xl navbar-light bg-light">
+<!-- SKIP LINK -->
+<div id="skiplink">
+    <a href="#content">Skip to main content</a>
+</div>
+
+<div class="navbar navbar-topbar navbar-expand-xl navbar-light bg-light" role="region" aria-label="Store information">
     <div class="container">
         <!-- Promo -->
         <div class="mr-xl-8">
@@ -19,16 +24,16 @@
 </div>
 
 <!-- NAVBAR -->
-<div class="navbar navbar-expand-lg navbar-light bg-white">
+<header class="navbar navbar-expand-lg navbar-light bg-white">
     <div class="container">
         <!-- Brand -->
         <h1 class="sr-hidden">ACME Fashion House</h1>
         <a class="navbar-brand" href="#">
-            <img src="./assets/img/site/logo.png" width="209" height="81">
+            <img src="./assets/img/site/logo.png" alt="ACME Fashion House" width="209" height="81">
         </a>
 
         <!-- Collapse -->
-        <div class="collapse navbar-collapse" id="navbarCollapse">
+        <nav class="collapse navbar-collapse" id="navbarCollapse" aria-label="Main">
             <!-- Nav -->
             <ul class="navbar-nav mx-auto">
                 <li class="nav-item dropdown">
@@ -59,34 +64,34 @@
             <!-- Nav -->
             <ul class="navbar-nav flex-row">
                 <li class="nav-item">
-                    <a class="nav-link" href="#">
-                        <i class="fe fe-search"></i>
+                    <a class="nav-link" href="#" aria-label="Search">
+                        <i class="fe fe-search" aria-hidden="true"></i>
                     </a>
                 </li>
                 <li class="nav-item ml-lg-n4">
-                    <a class="nav-link" href="#">
-                        <i class="fe fe-user"></i>
+                    <a class="nav-link" href="#" aria-label="Your account">
+                        <i class="fe fe-user" aria-hidden="true"></i>
                     </a>
                 </li>
                 <li class="nav-item ml-lg-n4">
-                    <a class="nav-link" href="#">
-                        <i class="fe fe-heart"></i>
+                    <a class="nav-link" href="#" aria-label="Wishlist">
+                        <i class="fe fe-heart" aria-hidden="true"></i>
                     </a>
                 </li>
                 <li class="nav-item ml-lg-n4">
-                    <a class="nav-link" href="#">
+                    <a class="nav-link" href="#" aria-label="Shopping cart, 2 items">
 								<span data-cart-items="2">
-									<i class="fe fe-shopping-cart"></i>
+									<i class="fe fe-shopping-cart" aria-hidden="true"></i>
 								</span>
                     </a>
                 </li>
             </ul>
-        </div>
+        </nav>
     </div>
-</div>
+</header>
 
 <!-- PROMO -->
-<div class="py-3 bg-dark bg-pattern mb-4 promo">
+<div class="py-3 bg-dark bg-pattern mb-4 promo" role="region" aria-label="Promotion">
     <div class="container">
         <div class="row">
             <div class="col-12">
@@ -101,6 +106,9 @@
     </div>
 </div>
 
+<!-- MAIN CONTENT -->
+<main id="content">
+
 <!-- CATEGORIES -->
 <div>
     <div class="row no-gutters d-block d-lg-flex">
@@ -111,9 +119,9 @@
                 <div class="card-body mt-auto mb-n11 py-8">
                     <!-- Heading -->
                     <div class="center itemHeader">
-                        <div class="mb-0 font-weight-bolder h2">
+                        <h2 class="mb-0 font-weight-bolder h2">
                             Women
-                        </div>
+                        </h2>
                     </div>
                 </div>
                 <div class="card-body mt-auto py-8">
@@ -133,9 +141,9 @@
                 <div class="card-body mt-auto mb-n11 py-8">
                     <!-- Heading -->
                     <div class="center itemHeader">
-                        <div class="mb-0 font-weight-bolder h2">
+                        <h2 class="mb-0 font-weight-bolder h2">
                             Men
-                        </div>
+                        </h2>
                     </div>
                 </div>
                 <div class="card-body mt-auto py-8">
@@ -153,9 +161,9 @@
                 <div class="card-body mt-auto mb-n11 py-8">
                     <!-- Heading -->
                     <div class="center itemHeader">
-                        <div class="mb-0 font-weight-bolder h2">
+                        <h2 class="mb-0 font-weight-bolder h2">
                             Kids
-                        </div>
+                        </h2>
                     </div>
                 </div>
                 <div class="card-body mt-auto py-8">
@@ -279,7 +287,7 @@
                 </div>
 
                 <!-- Heading -->
-                <div class="mb-4 h2BestPicks">Best Picks 2020</div>
+                <h2 class="mb-4 h2BestPicks">Best Picks 2020</h2>
 
                 <!-- Subheading -->
                 <p class="mb-10 text-gray-500">
@@ -300,11 +308,11 @@
 
                         <div class="itemHeader">
                             <!-- Heading -->
-                            <div class="h4 mb-0">Bags Collection</div>
+                            <h3 class="h4 mb-0">Bags Collection</h3>
 
                             <!-- Link -->
-                            <a class="btn btn-link stretched-link text-reset" href="#">
-                                Shop Now <i class="fe fe-arrow-right ml-2"></i>
+                            <a class="btn btn-link stretched-link text-reset" href="#" aria-label="Shop now: Bags Collection">
+                                Shop Now <i class="fe fe-arrow-right ml-2" aria-hidden="true"></i>
                             </a>
                         </div>
                     </div>
@@ -324,11 +332,11 @@
 
                         <div class="itemHeader">
                             <!-- Heading -->
-                            <div class="h4 mb-0">Printed men’s Shirts</div>
+                            <h3 class="h4 mb-0">Printed men’s Shirts</h3>
 
                             <!-- Link -->
-                            <a class="btn btn-link stretched-link px-0 text-reset" href="#">
-                                Shop Now <i class="fe fe-arrow-right ml-2"></i>
+                            <a class="btn btn-link stretched-link px-0 text-reset" href="#" aria-label="Shop now: Printed men’s Shirts">
+                                Shop Now <i class="fe fe-arrow-right ml-2" aria-hidden="true"></i>
                             </a>
                         </div>
                     </div>
@@ -341,11 +349,11 @@
                     <div class="card-body my-auto px-md-10 text-center text-md-left">
                         <!-- Heading -->
                         <div class="itemHeader">
-                            <div class="h4 mb-0">Basic women’s Dresses</div>
+                            <h3 class="h4 mb-0">Basic women’s Dresses</h3>
 
                             <!-- Link -->
-                            <a class="btn btn-link stretched-link px-0 text-reset" href="#">
-                                Shop Now <i class="fe fe-arrow-right ml-2"></i>
+                            <a class="btn btn-link stretched-link px-0 text-reset" href="#" aria-label="Shop now: Basic women’s Dresses">
+                                Shop Now <i class="fe fe-arrow-right ml-2" aria-hidden="true"></i>
                             </a>
                         </div>
                     </div>
@@ -359,11 +367,11 @@
                     <div class="card-body my-auto text-center">
                         <!-- Heading -->
                         <div class="itemHeader">
-                            <div class="h4 mb-0">Sweatshirts</div>
+                            <h3 class="h4 mb-0">Sweatshirts</h3>
 
                             <!-- Link -->
-                            <a class="btn btn-link stretched-link text-reset" href="#">
-                                Shop Now <i class="fe fe-arrow-right ml-2"></i>
+                            <a class="btn btn-link stretched-link text-reset" href="#" aria-label="Shop now: Sweatshirts">
+                                Shop Now <i class="fe fe-arrow-right ml-2" aria-hidden="true"></i>
                             </a>
                         </div>
                     </div>
@@ -379,7 +387,7 @@
         <div class="row justify-content-center">
             <div class="col-12 col-md-10 col-lg-8 col-xl-6">
                 <!-- Heading -->
-                <div class="h2 mb-4 text-center">Top month Sellers</div>
+                <h2 class="h2 mb-4 text-center">Top month Sellers</h2>
 
                 <!-- Nav -->
                 <div class="nav justify-content-center mb-10">
@@ -405,23 +413,23 @@
                             <!-- Image -->
                             <div class="card-img">
                                 <!-- Image -->
-                                <a href="#">
-                                    <img class="card-img-top card-img-front" src="./assets/img/site/sandals.png"
+                                <a href="#" aria-label="View Leather mid-heel Sandals">
+                                    <img class="card-img-top card-img-front" src="./assets/img/site/sandals.png" alt="Leather mid-heel Sandals"
                                          width="253" height="300">
                                 </a>
 
                                 <!-- Actions -->
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-eye"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Quick view">
+                                    <i class="fe fe-eye" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-shopping-cart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to shopping cart">
+                                    <i class="fe fe-shopping-cart" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-heart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to wishlist">
+                                    <i class="fe fe-heart" aria-hidden="true"></i>
                                 </button>
                             </div>
 
@@ -433,11 +441,11 @@
                                 </div>
 
                                 <!-- Title -->
-                                <div class="font-weight-bold">
+                                <h3 class="font-weight-bold">
                                     <a class="text-body" href="#">
                                         Leather mid-heel Sandals
                                     </a>
-                                </div>
+                                </h3>
 
                                 <!-- Price -->
                                 <div class="font-weight-bold text-muted">
@@ -453,22 +461,22 @@
                             <!-- Image -->
                             <div class="card-img">
                                 <!-- Image -->
-                                <a href="#">
+                                <a href="#" aria-label="View Cotton floral print Dress">
                                     <img class="card-img-top card-img-back"
-                                         src="./assets/img/site/floraldress.png" width="253" height="300">
+                                         src="./assets/img/site/floraldress.png" alt="Cotton floral print Dress" width="253" height="300">
                                 </a>
 
                                 <!-- Actions -->
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-eye"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Quick view">
+                                    <i class="fe fe-eye" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-shopping-cart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to shopping cart">
+                                    <i class="fe fe-shopping-cart" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-heart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to wishlist">
+                                    <i class="fe fe-heart" aria-hidden="true"></i>
                                 </button>
                             </div>
 
@@ -480,11 +488,11 @@
                                 </div>
 
                                 <!-- Title -->
-                                <div class="font-weight-bold">
+                                <h3 class="font-weight-bold">
                                     <a class="text-body" href="#">
                                         Cotton floral print Dress
                                     </a>
-                                </div>
+                                </h3>
 
                                 <!-- Price -->
                                 <div class="font-weight-bold text-muted">
@@ -506,22 +514,22 @@
                             <!-- Image -->
                             <div class="card-img">
                                 <!-- Image -->
-                                <a href="#">
+                                <a href="#" aria-label="View Leather Sneakers">
                                     <img class="card-img-top card-img-back"
-                                         src="./assets/img/site/leathersneaker.png" width="253" height="300">
+                                         src="./assets/img/site/leathersneaker.png" alt="Leather Sneakers" width="253" height="300">
                                 </a>
 
                                 <!-- Actions -->
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-eye"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Quick view">
+                                    <i class="fe fe-eye" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-shopping-cart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to shopping cart">
+                                    <i class="fe fe-shopping-cart" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-heart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to wishlist">
+                                    <i class="fe fe-heart" aria-hidden="true"></i>
                                 </button>
                             </div>
 
@@ -533,11 +541,11 @@
                                 </div>
 
                                 <!-- Title -->
-                                <div class="font-weight-bold">
+                                <h3 class="font-weight-bold">
                                     <a class="text-body" href="#">
                                         Leather Sneakers
                                     </a>
-                                </div>
+                                </h3>
 
                                 <!-- Price -->
                                 <div class="font-weight-bold">
@@ -553,23 +561,23 @@
                             <!-- Image -->
                             <div class="card-img">
                                 <!-- Image -->
-                                <a href="#">
+                                <a href="#" aria-label="View Cropped cotton Top">
                                     <img class="card-img-top card-img-front"
-                                         src="./assets/img/site/croppedtop.png" width="253" height="300">
+                                         src="./assets/img/site/croppedtop.png" alt="Cropped cotton Top" width="253" height="300">
                                 </a>
 
                                 <!-- Actions -->
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-eye"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Quick view">
+                                    <i class="fe fe-eye" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-shopping-cart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to shopping cart">
+                                    <i class="fe fe-shopping-cart" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-heart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to wishlist">
+                                    <i class="fe fe-heart" aria-hidden="true"></i>
                                 </button>
                             </div>
 
@@ -581,11 +589,11 @@
                                 </div>
 
                                 <!-- Title -->
-                                <div class="font-weight-bold">
+                                <h3 class="font-weight-bold">
                                     <a class="text-body" href="#">
                                         Cropped cotton Top
                                     </a>
-                                </div>
+                                </h3>
 
                                 <!-- Price -->
                                 <div class="font-weight-bold text-muted">
@@ -601,22 +609,22 @@
                             <!-- Image -->
                             <div class="card-img">
                                 <!-- Image -->
-                                <a href="#">
+                                <a href="#" aria-label="View Floral print midi Dress">
                                     <img class="card-img-top card-img-front"
-                                         src="./assets/img/site/mididress.png" width="253" height="300">
+                                         src="./assets/img/site/mididress.png" alt="Floral print midi Dress" width="253" height="300">
                                 </a>
 
                                 <!-- Actions -->
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-eye"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Quick view">
+                                    <i class="fe fe-eye" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-shopping-cart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to shopping cart">
+                                    <i class="fe fe-shopping-cart" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-heart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to wishlist">
+                                    <i class="fe fe-heart" aria-hidden="true"></i>
                                 </button>
                             </div>
 
@@ -628,11 +636,11 @@
                                 </div>
 
                                 <!-- Title -->
-                                <div class="font-weight-bold">
+                                <h3 class="font-weight-bold">
                                     <a class="text-body" href="#">
                                         Floral print midi Dress
                                     </a>
-                                </div>
+                                </h3>
 
                                 <!-- Price -->
                                 <div class="font-weight-bold text-muted">
@@ -655,22 +663,22 @@
                             <!-- Image -->
                             <div class="card-img">
                                 <!-- Image -->
-                                <a href="product.html">
-                                    <img class="card-img-top card-img-back" src="./assets/img/site/suedebag.png"
+                                <a href="product.html" aria-label="View Suede cross body Bag">
+                                    <img class="card-img-top card-img-back" src="./assets/img/site/suedebag.png" alt="Suede cross body Bag"
                                          width="253" height="300">
                                 </a>
 
                                 <!-- Actions -->
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-eye"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Quick view">
+                                    <i class="fe fe-eye" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-shopping-cart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to shopping cart">
+                                    <i class="fe fe-shopping-cart" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-heart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to wishlist">
+                                    <i class="fe fe-heart" aria-hidden="true"></i>
                                 </button>
                             </div>
 
@@ -683,11 +691,11 @@
                                 </div>
 
                                 <!-- Title -->
-                                <div class="font-weight-bold">
+                                <h3 class="font-weight-bold">
                                     <a class="text-body" href="#">
                                         Suede cross body Bag
                                     </a>
-                                </div>
+                                </h3>
 
                                 <!-- Price -->
                                 <div class="font-weight-bold">
@@ -703,23 +711,23 @@
                             <!-- Image -->
                             <div class="card-img">
                                 <!-- Image -->
-                                <a href="product.html">
+                                <a href="product.html" aria-label="View Printed A-line Skirt">
                                     <img class="card-img-top card-img-back"
-                                         src="./assets/img/site/alineskirt.png" width="253" height="300">
+                                         src="./assets/img/site/alineskirt.png" alt="Printed A-line Skirt" width="253" height="300">
                                 </a>
 
                                 <!-- Actions -->
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-eye"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Quick view">
+                                    <i class="fe fe-eye" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-shopping-cart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to shopping cart">
+                                    <i class="fe fe-shopping-cart" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-heart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to wishlist">
+                                    <i class="fe fe-heart" aria-hidden="true"></i>
                                 </button>
                             </div>
 
@@ -731,11 +739,11 @@
                                 </div>
 
                                 <!-- Title -->
-                                <div class="font-weight-bold">
+                                <h3 class="font-weight-bold">
                                     <a class="text-body" href="#">
                                         Printed A-line Skirt
                                     </a>
-                                </div>
+                                </h3>
 
                                 <!-- Price -->
                                 <div class="font-weight-bold text-muted">
@@ -755,22 +763,22 @@
                             <!-- Image -->
                             <div class="card-img">
                                 <!-- Image -->
-                                <a href="#">
+                                <a href="#" aria-label="View Heel strappy Sandals">
                                     <img class="card-img-top card-img-front"
-                                         src="./assets/img/site/strappysandals.png" width="253" height="300">
+                                         src="./assets/img/site/strappysandals.png" alt="Heel strappy Sandals" width="253" height="300">
                                 </a>
 
                                 <!-- Actions -->
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-eye"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Quick view">
+                                    <i class="fe fe-eye" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-shopping-cart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to shopping cart">
+                                    <i class="fe fe-shopping-cart" aria-hidden="true"></i>
                                 </button>
 
-                                <button class="btn btn-xs btn-circle btn-white-primary">
-                                    <i class="fe fe-heart"></i>
+                                <button class="btn btn-xs btn-circle btn-white-primary" aria-label="Add to wishlist">
+                                    <i class="fe fe-heart" aria-hidden="true"></i>
                                 </button>
                             </div>
 
@@ -782,11 +790,11 @@
                                 </div>
 
                                 <!-- Title -->
-                                <div class="font-weight-bold">
+                                <h3 class="font-weight-bold">
                                     <a class="text-body" href="#">
                                         Heel strappy Sandals
                                     </a>
-                                </div>
+                                </h3>
 
                                 <!-- Price -->
                                 <div class="font-weight-bold text-muted">
@@ -813,9 +821,9 @@
                 </div>
 
                 <!-- Heading -->
-                <div class="h2 mb-10">
+                <h2 class="h2 mb-10">
                     Latest Buyers Reviews
-                </div>
+                </h2>
             </div>
         </div>
         <div class="row">
@@ -828,7 +836,7 @@
                         <div class="row align-items-center mb-6">
                             <div class="col-4">
                                 <!-- Image -->
-                                <img src="./assets/img/site/smallsneakers.png" class="img-fluid" width="73"
+                                <img src="./assets/img/site/smallsneakers.png" alt="Low top Sneakers" class="img-fluid" width="73"
                                      height="73">
                             </div>
                             <div class="col-8 ml-n2">
@@ -839,9 +847,9 @@
                                     </a>
 
                                     <!-- Heading -->
-                                    <a class="d-block font-weight-bold text-body" href="#">
+                                    <h3><a class="d-block font-weight-bold text-body" href="#">
                                         Low top Sneakers
-                                    </a>
+                                    </a></h3>
                                 </div>
                                 <!-- Rating -->
                                 <div class="rating font-size-xxs text-warning">
@@ -865,17 +873,17 @@
                         </div>
 
                         <!-- Blockquote -->
-                        <div class="mb-0">
+                        <blockquote class="mb-0">
                             <p class="text-muted">
                                 These sneakers are just what I needed! they have a mixture of fabrics, and provide
                                 fantastic heel support. The underside however, has a hard wearing sole which becomes
                                 slippery in the rain.
                             </p>
-                            <div class="font-size-xs text-muted">
+                            <footer class="font-size-xs text-muted">
                                 Logan Edwards,
                                 <time datetime="2019-06-01">01 Jun 2019</time>
-                            </div>
-                        </div>
+                            </footer>
+                        </blockquote>
                     </div>
                 </div>
             </div>
@@ -889,7 +897,7 @@
                         <div class="row align-items-center mb-6">
                             <div class="col-4">
                                 <!-- Image -->
-                                <img src="./assets/img/site/cottondress.png" class="img-fluid" width="73"
+                                <img src="./assets/img/site/cottondress.png" alt="Cotton print Dress" class="img-fluid" width="73"
                                      height="73">
                             </div>
                             <div class="col-8 ml-n2">
@@ -900,9 +908,9 @@
                                     </a>
 
                                     <!-- Heading -->
-                                    <a class="d-block font-weight-bold text-body" href="#">
+                                    <h3><a class="d-block font-weight-bold text-body" href="#">
                                         Cotton print Dress
-                                    </a>
+                                    </a></h3>
                                 </div>
                                 <!-- Rating -->
                                 <div class="rating font-size-xxs text-warning">
@@ -927,17 +935,17 @@
                         </div>
 
                         <!-- Blockquote -->
-                        <div class="mb-0">
+                        <blockquote class="mb-0">
                             <p class="text-muted">
                                 The print on the dress is just what I've been looking for. It has several layers and
                                 goes from near transparent to opaque and then a dark colour. The cut is very
                                 complementary as well, loose and functional but can be dressed up for events.
                             </p>
-                            <div class="font-size-xs text-muted">
+                            <footer class="font-size-xs text-muted">
                                 Jane Jefferson,
                                 <time datetime="2019-05-29">29 May 2019</time>
-                            </div>
-                        </div>
+                            </footer>
+                        </blockquote>
                     </div>
                 </div>
 
@@ -952,7 +960,7 @@
                         <div class="row align-items-center mb-6">
                             <div class="col-4">
                                 <!-- Image -->
-                                <img src="./assets/img/site/tshirt.png" class="img-fluid" width="73" height="73">
+                                <img src="./assets/img/site/tshirt.png" alt="Oversized print T-shirt" class="img-fluid" width="73" height="73">
                             </div>
                             <div class="col-8 ml-n2">
                                 <!-- Preheading -->
@@ -962,9 +970,9 @@
                                     </a>
 
                                     <!-- Heading -->
-                                    <a class="d-block font-weight-bold text-body" href="#">
+                                    <h3><a class="d-block font-weight-bold text-body" href="#">
                                         Oversized print T-shirt
-                                    </a>
+                                    </a></h3>
                                 </div>
                                 <!-- Rating -->
                                 <div class="rating font-size-xxs text-warning">
@@ -988,16 +996,16 @@
                         </div>
 
                         <!-- Blockquote -->
-                        <div class="mb-0">
+                        <blockquote class="mb-0">
                             <p class="text-muted">
                                 The t-shirt wasn't as oversized as I was expecting. It pulls around the arms, and
                                 bunches up around the waist. I've noticed the colour beginning to fade to a grey.
                             </p>
-                            <div class="font-size-xs text-muted">
+                            <footer class="font-size-xs text-muted">
                                 Darrell Baker,
                                 <time datetime="2019-05-18">18 May 2019</time>
-                            </div>
-                        </div>
+                            </footer>
+                        </blockquote>
                     </div>
                 </div>
             </div>
@@ -1011,7 +1019,7 @@
         <div class="row">
             <div class="col-12 text-center">
                 <!-- Heading -->
-                <div class="mb-3 h2">ACME brands</div>
+                <h2 class="mb-3 h2">ACME brands</h2>
 
                 <!-- Subheading -->
                 <p class="mb-10 font-size-lg text-gray-500">
@@ -1025,10 +1033,10 @@
                 <!-- Card -->
                 <div class="card mb-2">
                     <!-- Image -->
-                    <img src="./assets/img/products/product-16.jpg" class="card-img">
+                    <img src="./assets/img/products/product-16.jpg" alt="Photo of an ACME outfit" class="card-img">
 
                     <!-- Overlay -->
-                    <a class="card-img-overlay align-items-center bg-dark-40" href="#">
+                    <a class="card-img-overlay align-items-center bg-dark-40" href="#" aria-label="View photo: 248 likes, 3 comments">
                         <p class="my-0 font-size-xxs text-center text-white">
                             <i class="fe fe-heart mr-2"></i> 248 <i class="fe fe-message-square mr-2 ml-3"></i> 3
                         </p>
@@ -1040,10 +1048,10 @@
                 <div class="card mb-2">
 
                     <!-- Image -->
-                    <img src="./assets/img/products/product-17.jpg" class="card-img">
+                    <img src="./assets/img/products/product-17.jpg" alt="Photo of an ACME outfit" class="card-img">
 
                     <!-- Overlay -->
-                    <a class="card-img-overlay align-items-center bg-dark-40" href="#">
+                    <a class="card-img-overlay align-items-center bg-dark-40" href="#" aria-label="View photo: 967 likes, 8 comments">
                         <p class="my-0 font-size-xxs text-center text-white">
                             <i class="fe fe-heart mr-2"></i> 967 <i class="fe fe-message-square mr-2 ml-3"></i> 8
                         </p>
@@ -1056,10 +1064,10 @@
                 <div class="card mb-2">
 
                     <!-- Image -->
-                    <img src="./assets/img/products/product-18.jpg" class="card-img">
+                    <img src="./assets/img/products/product-18.jpg" alt="Photo of an ACME outfit" class="card-img">
 
                     <!-- Overlay -->
-                    <a class="card-img-overlay align-items-center bg-dark-40" href="#">
+                    <a class="card-img-overlay align-items-center bg-dark-40" href="#" aria-label="View photo: 685 likes, 12 comments">
                         <p class="my-0 font-size-xxs text-center text-white">
                             <i class="fe fe-heart mr-2"></i> 685 <i class="fe fe-message-square mr-2 ml-3"></i> 12
                         </p>
@@ -1071,10 +1079,10 @@
                 <div class="card mb-2">
 
                     <!-- Image -->
-                    <img src="./assets/img/products/product-19.jpg" class="card-img">
+                    <img src="./assets/img/products/product-19.jpg" alt="Photo of an ACME outfit" class="card-img">
 
                     <!-- Overlay -->
-                    <a class="card-img-overlay align-items-center bg-dark-40" href="#">
+                    <a class="card-img-overlay align-items-center bg-dark-40" href="#" aria-label="View photo: 124 likes, 3 comments">
                         <p class="my-0 font-size-xxs text-center text-white">
                             <i class="fe fe-heart mr-2"></i> 124 <i class="fe fe-message-square mr-2 ml-3"></i> 3
                         </p>
@@ -1089,10 +1097,10 @@
                 <div class="card">
 
                     <!-- Image -->
-                    <img src="./assets/img/products/product-20.jpg" class="card-img">
+                    <img src="./assets/img/products/product-20.jpg" alt="Photo of an ACME outfit" class="card-img">
 
                     <!-- Overlay -->
-                    <a class="card-img-overlay align-items-center bg-dark-40" href="#">
+                    <a class="card-img-overlay align-items-center bg-dark-40" href="#" aria-label="View photo: 356 likes, 87 comments">
                         <p class="my-0 font-size-xxs text-center text-white">
                             <i class="fe fe-heart mr-2"></i> 356 <i class="fe fe-message-square mr-2 ml-3"></i> 87
                         </p>
@@ -1106,10 +1114,10 @@
                 <div class="card">
 
                     <!-- Image -->
-                    <img src="./assets/img/products/product-21.jpg" class="card-img">
+                    <img src="./assets/img/products/product-21.jpg" alt="Photo of an ACME outfit" class="card-img">
 
                     <!-- Overlay -->
-                    <a class="card-img-overlay align-items-center bg-dark-40" href="#">
+                    <a class="card-img-overlay align-items-center bg-dark-40" href="#" aria-label="View photo: 868 likes, 47 comments">
                         <p class="my-0 font-size-xxs text-center text-white">
                             <i class="fe fe-heart mr-2"></i> 868 <i class="fe fe-message-square mr-2 ml-3"></i> 47
                         </p>
@@ -1121,47 +1129,49 @@
         <div class="row">
             <div class="col-4 col-sm-3 col-md text-center">
                 <!-- Brand -->
-                <img src="./assets/img/brands/gray-350/mango.svg" class="img-fluid mb-7 mb-md-0">
+                <img src="./assets/img/brands/gray-350/mango.svg" alt="Mango" class="img-fluid mb-7 mb-md-0">
             </div>
             <div class="col-4 col-sm-3 col-md text-center">
                 <!-- Brand -->
-                <img src="./assets/img/brands/gray-350/zara.svg" class="img-fluid mb-7 mb-md-0">
+                <img src="./assets/img/brands/gray-350/zara.svg" alt="Zara" class="img-fluid mb-7 mb-md-0">
             </div>
             <div class="col-4 col-sm-3 col-md text-center">
                 <!-- Brand -->
-                <img src="./assets/img/brands/gray-350/reebok.svg" class="img-fluid mb-7 mb-md-0">
+                <img src="./assets/img/brands/gray-350/reebok.svg" alt="Reebok" class="img-fluid mb-7 mb-md-0">
             </div>
             <div class="col-4 col-sm-3 col-md text-center">
                 <!-- Brand -->
-                <img src="./assets/img/brands/gray-350/asos.svg" class="img-fluid mb-7 mb-md-0">
+                <img src="./assets/img/brands/gray-350/asos.svg" alt="ASOS" class="img-fluid mb-7 mb-md-0">
             </div>
             <div class="col-4 col-sm-3 col-md text-center">
                 <!-- Brand -->
-                <img src="./assets/img/brands/gray-350/stradivarius.svg" class="img-fluid mb-6 mb-sm-0">
+                <img src="./assets/img/brands/gray-350/stradivarius.svg" alt="Stradivarius" class="img-fluid mb-6 mb-sm-0">
             </div>
             <div class="col-4 col-sm-3 col-md text-center">
                 <!-- Brand -->
-                <img src="./assets/img/brands/gray-350/adidas.svg" class="img-fluid mb-6 mb-sm-0">
+                <img src="./assets/img/brands/gray-350/adidas.svg" alt="Adidas" class="img-fluid mb-6 mb-sm-0">
             </div>
             <div class="col-4 col-sm-3 col-md text-center">
                 <!-- Brand -->
-                <img src="./assets/img/brands/gray-350/bershka.svg" class="img-fluid">
+                <img src="./assets/img/brands/gray-350/bershka.svg" alt="Bershka" class="img-fluid">
             </div>
         </div>
     </div>
 </div>
 
+</main>
+
 <!-- FOOTER -->
-<div class="bg-dark bg-cover footer">
+<footer class="bg-dark bg-cover footer">
     <div class="py-12 border-bottom border-gray-700">
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-12 col-md-10 col-lg-8 col-xl-6">
 
                     <!-- Heading -->
-                    <div class="h5 mb-7 text-center text-white">Want the latest style ideas and fashion advice in your
+                    <h2 class="h5 mb-7 text-center text-white">Want the latest style ideas and fashion advice in your
                         inbox?
-                    </div>
+                    </h2>
 
                     <!-- Form -->
                     <form class="mb-11">
@@ -1180,59 +1190,67 @@
             <div class="row">
                 <div class="col-12 col-md-3">
                     <!-- Heading -->
-                    <img src="./assets/img/site/logobw.png" width="205" height="81">
+                    <img src="./assets/img/site/logobw.png" alt="ACME Fashion House" width="205" height="81">
                 </div>
                 <div class="col-6 col-sm">
 
                     <!-- Heading -->
                     <div class="heading-xxs mb-4 text-white">
-                        <div>Support</div>
+                        <h2>Support</h2>
                     </div>
 
-                    <div><a class="text-gray-300" tabindex="1" href="#">Contact Us</a></div>
-                    <div><a class="text-gray-300" tabindex="2" href="#">FAQs</a></div>
-                    <div><a class="text-gray-300" tabindex="3" href="#">Size Guide</a></div>
-                    <div><a class="text-gray-300" tabindex="4" href="#">Shipping & Returns</a></div>
-
-                </div>
-                <div class="col-6 col-sm">
-
-                    <!-- Heading -->
-                    <div class="heading-xxs mb-4 text-white">
-                        <div>Shop</div>
-                    </div>
-
-                    <div><a class="text-gray-300" tabindex="5" href="#">Men's Shopping</a></div>
-                    <div><a class="text-gray-300" tabindex="6" href="#">Women's Shopping</a></div>
-                    <div><a class="text-gray-300" tabindex="7" href="#">Kids' Shopping</a></div>
-                    <div><a class="text-gray-300" tabindex="8" href="#">Discounts</a></div>
+                    <ul>
+                        <li><a class="text-gray-300" href="#">Contact Us</a></li>
+                        <li><a class="text-gray-300" href="#">FAQs</a></li>
+                        <li><a class="text-gray-300" href="#">Size Guide</a></li>
+                        <li><a class="text-gray-300" href="#">Shipping & Returns</a></li>
+                    </ul>
 
                 </div>
                 <div class="col-6 col-sm">
 
                     <!-- Heading -->
                     <div class="heading-xxs mb-4 text-white">
-                        <div>Company</div>
+                        <h2>Shop</h2>
                     </div>
 
-                    <div><a class="text-gray-300" tabindex="9" href="#">How we work</a></div>
-                    <div><a class="text-gray-300" tabindex="10" href="#">Achievements</a></div>
-                    <div><a class="text-gray-300" tabindex="11" href="#">Our Mission</a></div>
-                    <div><a class="text-gray-300" tabindex="12" href="#">Meet the Team</a></div>
-                    <div><a class="text-gray-300" tabindex="13" href="#">Web accessibility policy</a></div>
+                    <ul>
+                        <li><a class="text-gray-300" href="#">Men's Shopping</a></li>
+                        <li><a class="text-gray-300" href="#">Women's Shopping</a></li>
+                        <li><a class="text-gray-300" href="#">Kids' Shopping</a></li>
+                        <li><a class="text-gray-300" href="#">Discounts</a></li>
+                    </ul>
 
                 </div>
                 <div class="col-6 col-sm">
 
                     <!-- Heading -->
                     <div class="heading-xxs mb-4 text-white">
-                        <div>Contact</div>
+                        <h2>Company</h2>
                     </div>
 
-                    <div><a class="text-gray-300" tabindex="14" href="#">Contact Us</a></div>
-                    <div><a class="text-gray-300" tabindex="15" href="#">Become a Dealer</a></div>
-                    <div><a class="text-gray-300" tabindex="16" href="#">+61 1234 567890</a></div>
-                    <div><a class="text-gray-300" tabindex="17" href="#">hello@canaxess.com.au</a></div>
+                    <ul>
+                        <li><a class="text-gray-300" href="#">How we work</a></li>
+                        <li><a class="text-gray-300" href="#">Achievements</a></li>
+                        <li><a class="text-gray-300" href="#">Our Mission</a></li>
+                        <li><a class="text-gray-300" href="#">Meet the Team</a></li>
+                        <li><a class="text-gray-300" href="#">Web accessibility policy</a></li>
+                    </ul>
+
+                </div>
+                <div class="col-6 col-sm">
+
+                    <!-- Heading -->
+                    <div class="heading-xxs mb-4 text-white">
+                        <h2>Contact</h2>
+                    </div>
+
+                    <ul>
+                        <li><a class="text-gray-300" href="#">Contact Us</a></li>
+                        <li><a class="text-gray-300" href="#">Become a Dealer</a></li>
+                        <li><a class="text-gray-300" href="#">+61 1234 567890</a></li>
+                        <li><a class="text-gray-300" href="#">hello@canaxess.com.au</a></li>
+                    </ul>
 
                 </div>
             </div>
@@ -1243,17 +1261,18 @@
                     <div class="col-auto">
 
                         <!-- Payment methods -->
-                        <img class="footer-payment" src="./assets/img/payment/mastercard.svg">
-                        <img class="footer-payment" src="./assets/img/payment/visa.svg">
-                        <img class="footer-payment" src="./assets/img/payment/amex.svg">
-                        <img class="footer-payment" src="./assets/img/payment/paypal.svg">
-                        <img class="footer-payment" src="./assets/img/payment/maestro.svg">
-                        <img class="footer-payment" src="./assets/img/payment/klarna.svg">
+                        <img class="footer-payment" src="./assets/img/payment/mastercard.svg" alt="Mastercard">
+                        <img class="footer-payment" src="./assets/img/payment/visa.svg" alt="Visa">
+                        <img class="footer-payment" src="./assets/img/payment/amex.svg" alt="American Express">
+                        <img class="footer-payment" src="./assets/img/payment/paypal.svg" alt="PayPal">
+                        <img class="footer-payment" src="./assets/img/payment/maestro.svg" alt="Maestro">
+                        <img class="footer-payment" src="./assets/img/payment/klarna.svg" alt="Klarna">
 
                     </div>
                 </div>
             </div>
         </div>
     </div>
+</footer>
 </body>
 </html>
