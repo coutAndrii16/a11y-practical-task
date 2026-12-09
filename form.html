@@ -9,7 +9,7 @@
   <title>Create Account | ACME Fashion House</title>
 </head>
 <body>
-<div class="navbar navbar-topbar navbar-expand-xl navbar-light bg-light">
+<div class="navbar navbar-topbar navbar-expand-xl navbar-light bg-light" role="region" aria-label="Store information">
   <div class="container">
     <!-- Promo -->
     <div class="mr-xl-8">
@@ -27,7 +27,7 @@
     <!-- Brand -->
     <h1 class="sr-hidden">ACME Fashion House</h1>
     <a class="navbar-brand" href="#">
-      <img src="./assets/img/site/logo.png" width="209" height="81">
+      <img src="./assets/img/site/logo.png" alt="ACME Fashion House" width="209" height="81">
     </a>
 
     <!-- Collapse -->
@@ -62,25 +62,25 @@
       <!-- Nav -->
       <ul class="navbar-nav flex-row">
         <li class="nav-item">
-          <a class="nav-link" href="#">
-            <i class="fe fe-search"></i>
+          <a class="nav-link" href="#" aria-label="Search">
+            <i class="fe fe-search" aria-hidden="true"></i>
           </a>
         </li>
         <li class="nav-item ml-lg-n4">
-          <a class="nav-link" href="#">
-            <i class="fe fe-user"></i>
+          <a class="nav-link" href="#" aria-label="Your account">
+            <i class="fe fe-user" aria-hidden="true"></i>
           </a>
         </li>
         <li class="nav-item ml-lg-n4">
-          <a class="nav-link" href="#">
-            <i class="fe fe-heart"></i>
+          <a class="nav-link" href="#" aria-label="Wishlist">
+            <i class="fe fe-heart" aria-hidden="true"></i>
           </a>
         </li>
         <li class="nav-item ml-lg-n4">
-          <a class="nav-link" href="#">
-								<span data-cart-items="2">
-									<i class="fe fe-shopping-cart"></i>
-								</span>
+          <a class="nav-link" href="#" aria-label="Shopping cart, 2 items">
+									<span data-cart-items="2">
+										<i class="fe fe-shopping-cart" aria-hidden="true"></i>
+									</span>
           </a>
         </li>
       </ul>
@@ -89,7 +89,7 @@
 </header>
 
 <!-- PROMO -->
-<div class="py-3 bg-dark bg-pattern mb-4 promo">
+<div class="py-3 bg-dark bg-pattern mb-4 promo" role="region" aria-label="Promotion">
   <div class="container">
     <div class="row">
       <div class="col-12">
@@ -121,9 +121,9 @@
 
           <div class="border">
 
-            <label>Title</label>
+            <label for="title">Title <span class="text-danger" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <select class="custom-select" id="title">
+              <select class="custom-select" id="title" required>
                 <option value="? string: ?"></option>
                 <option value="Mr">Mr</option>
                 <option value="Mrs">Mrs</option>
@@ -138,19 +138,19 @@
               </select>
             </div>
 
-            <label>First Name</label>
+            <label for="first">First Name <span class="text-danger" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="first" class="form-control" autocomplete="off">
+              <input type="text" id="first" class="form-control" autocomplete="off" required>
             </div>
 
-            <label>Last Name</label>
+            <label for="last">Last Name <span class="text-danger" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="last" class="form-control" autocomplete="off" maxlength="40">
+              <input type="text" id="last" class="form-control" autocomplete="off" maxlength="40" required>
             </div>
 
-            <label>Email Address</label>
+            <label for="email">Email Address <span class="text-danger" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="email" class="form-control" autocomplete="off">
+              <input type="text" id="email" class="form-control" autocomplete="off" required>
             </div>
 
             <div class="custom-control custom-checkbox form-group">
@@ -158,9 +158,10 @@
               <label class="custom-control-label signup" for="signup">Signup to our newsletter</label>
             </div>
 
-            <p>Please indicate your shipping option preferences by selecting the relevant option</p>
+            <fieldset class="form-group">
+              <legend>Shipping options</legend>
+              <p>Please indicate your shipping option preferences by selecting the relevant option</p>
 
-            <div class=" form-group">
               <div class="custom-control custom-radio">
                 <input type="radio" id="customRadio1" name="customRadio" class="custom-control-input">
                 <label class="custom-control-label" for="customRadio1">Standard 10 to 14 days</label>
@@ -174,7 +175,7 @@
                 <input type="radio" id="customRadio3" name="customRadio" class="custom-control-input">
                 <label class="custom-control-label" for="customRadio3">3 workings days</label>
               </div>
-            </div>
+            </fieldset>
 
             <p>By creating an account, you acknowledge that you're aware that your personal data will be used in line with our <a href="#">Privacy Policy</a>. View our <a href="#">Customer Data Promise</a> for more information.</p>
 
@@ -201,7 +202,7 @@
           <form class="mb-11">
             <div class="form-row align-items-start">
               <div class="col">
-                <input type="email" class="form-control form-control-gray-700 form-control-lg" placeholder="Enter Email *">
+                <input type="email" class="form-control form-control-gray-700 form-control-lg" placeholder="Enter Email *" aria-label="Email address">
               </div>
               <div class="col-auto">
                 <button type="submit" class="btn btn-gray-500 btn-lg">Subscribe</button>
@@ -213,7 +214,7 @@
       <div class="row">
         <div class="col-12 col-md-3">
           <!-- Heading -->
-          <img src="./assets/img/site/logobw.png" width="205" height="81">
+          <img src="./assets/img/site/logobw.png" alt="ACME Fashion House" width="205" height="81">
         </div>
         <div class="col-6 col-sm">
 
@@ -276,12 +277,12 @@
           <div class="col-auto">
 
             <!-- Payment methods -->
-            <img class="footer-payment" src="./assets/img/payment/mastercard.svg" >
-            <img class="footer-payment" src="./assets/img/payment/visa.svg" >
-            <img class="footer-payment" src="./assets/img/payment/amex.svg" >
-            <img class="footer-payment" src="./assets/img/payment/paypal.svg" >
-            <img class="footer-payment" src="./assets/img/payment/maestro.svg" >
-            <img class="footer-payment" src="./assets/img/payment/klarna.svg" >
+            <img class="footer-payment" src="./assets/img/payment/mastercard.svg" alt="Mastercard" >
+            <img class="footer-payment" src="./assets/img/payment/visa.svg" alt="Visa" >
+            <img class="footer-payment" src="./assets/img/payment/amex.svg" alt="American Express" >
+            <img class="footer-payment" src="./assets/img/payment/paypal.svg" alt="PayPal" >
+            <img class="footer-payment" src="./assets/img/payment/maestro.svg" alt="Maestro" >
+            <img class="footer-payment" src="./assets/img/payment/klarna.svg" alt="Klarna" >
 
           </div>
         </div>
